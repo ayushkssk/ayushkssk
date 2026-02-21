@@ -41,10 +41,10 @@ Tech entrepreneur and full-stack developer passionate about creating impactful d
 
 ## Professional Experience 💼
 
-### Founder & Tech Lead at IT4B.in (2023 - Present)
+### Tech Lead at IT4B.in (2023 - Present)
 🌐 [it4b.in](https://it4b.in)
 **Key Responsibilities:**
-- Founded and managing IT4B (Innovate Technology For Business), a technology solutions company
+- Managing IT4B (Innovate Technology For Business), a technology solutions company
 - Providing comprehensive web development and app development services to businesses
 - Leading digital transformation initiatives for clients
 - Delivering innovative technology solutions tailored to business needs
