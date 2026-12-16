@@ -33,6 +33,12 @@ Tech entrepreneur and full-stack developer passionate about creating impactful d
 - Track record of successful project delivery across diverse tech stacks
 - Passionate about learning and embracing new challenges
 
+## Awards, Recognition & Client Impact 🏆
+
+- 🥇 **1st Prize Winner — Seva First Innovation Challenge (Bihar)** *(Dec 2026)*: Awarded *Certificate of Excellence* by **Startup Bihar & DIC Bhojpur** for building practical, local-first technology solutions for community and governance challenges.
+- 🏛️ **“Vision 2 Venture” Grand Hackathon — IIT Patna** *(Mar 2026)*: Recognized at **IIT Patna Incubation Centre’s 10th Anniversary (IC@10)** in the presence of Hon’ble IT Minister of Bihar, Ms. Shreyasi Singh.
+- 🤝 **25+ Happy Clients Across India** (`4.9/5` Client Satisfaction) — Delivering enterprise web, mobile, ERP, and AI automation through **IT4B.in** (DPIIT Startup India `#DIPP195729`, ISO 9001:2015 Certified, IIT Patna Incubated).
+
 ## Contact Information 📫
 - 📧 Email: Ayushkssk@gmail.com
 - 📱 Phone: +91 7768866355
