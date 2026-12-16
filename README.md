@@ -11,7 +11,7 @@
 </h3>
 
 ## About Me 👨‍💻
-Tech entrepreneur and full-stack developer passionate about creating impactful digital solutions. As the founder of IT4B.in and creator of community-focused applications, I blend technical expertise with social responsibility. My portfolio spans from enterprise healthcare solutions to grassroots community apps with 7000+ users.
+Tech entrepreneur and full-stack developer passionate about creating impactful digital solutions. As the founder of IT4B.in and creator of community-focused applications, I blend technical expertise with social responsibility. My portfolio spans from enterprise healthcare solutions and AI automation to live mobile apps on the Play Store and App Store.
 
 💡 **What I Do:**
 - Build scalable web and mobile applications that solve real problems
@@ -74,6 +74,15 @@ Tech entrepreneur and full-stack developer passionate about creating impactful d
 
 ## Projects 🛠️
 
+### 🏍️ BikeMate Assist
+Smart roadside assistance and two-wheeler service platform built for instant breakdown support, live tracking, and seamless rider assistance.
+
+### 🏙️ Arrah One
+Unified hyperlocal digital platform for Arrah connecting citizens with local services, businesses, and essential city updates.
+
+### ⚡ AI Automation & Workflows
+End-to-end AI automation pipelines integrating LLMs, WhatsApp Cloud API, and n8n/custom agents for automated lead generation, customer support, and business operations.
+
 ### 🚀 IT4B Base — Self-Hosted BaaS & Cloud Platform 🔗 [Live](https://base.it4b.in)
 Architected and deployed a self-hosted Appwrite cloud platform on Oracle Cloud (ARM64, 24 GB RAM) with custom wildcard hosting (`*.base.it4b.in`), `it4bbase-cli`, and automated R2 backups.
 
@@ -83,8 +92,8 @@ Built a zero-bill 4-layer AI Gateway (`ai.it4b.in`) and an ATS-optimized Harvard
 ### 💬 ZeroMsg — WhatsApp Cloud API & Automation 🔗 [Live](https://wa.it4b.in)
 Multi-tenant WhatsApp Cloud API platform for OTP authentication, transactional alerts, and automated business messaging.
 
-### 🏠 Pratappur Village Android App 🔗 [Download](https://drive.google.com/file/d/14w6r0j541FgUv-nUhGUpvOjfFlCVwGsI/view?usp=share_link)
-Personal initiative: Developed a comprehensive community app for my village. Features bilingual support (Hindi/English), emergency services, job listings, and photo gallery. Built with Flutter, Firebase Auth, and real-time sync. 7000+ downloads with active community engagement.
+### 🏠 Pratappur Village App 🔗 [Play Store & App Store](https://drive.google.com/file/d/14w6r0j541FgUv-nUhGUpvOjfFlCVwGsI/view?usp=share_link)
+Personal initiative: Developed a comprehensive community app for my village. Features bilingual support (Hindi/English), emergency services, job listings, and photo gallery. Built with Flutter, Firebase Auth, and real-time sync. Live on Google Play Store and Apple App Store.
 
 ### LinkVault - Smart Bookmark Manager 🔗 [Live](https://links.it4b.in)
 Smart bookmark management app with categorization, search, and cloud storage. Built with React.js, Node.js, MongoDB, and Firebase. Features PWA support and responsive design.
