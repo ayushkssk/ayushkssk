@@ -74,6 +74,15 @@ Tech entrepreneur and full-stack developer passionate about creating impactful d
 
 ## Projects 🛠️
 
+### 🚀 IT4B Base — Self-Hosted BaaS & Cloud Platform 🔗 [Live](https://base.it4b.in)
+Architected and deployed a self-hosted Appwrite cloud platform on Oracle Cloud (ARM64, 24 GB RAM) with custom wildcard hosting (`*.base.it4b.in`), `it4bbase-cli`, and automated R2 backups.
+
+### 🤖 IT4B AI & AI Resume Builder 🔗 [Live](https://resume.base.it4b.in)
+Built a zero-bill 4-layer AI Gateway (`ai.it4b.in`) and an ATS-optimized Harvard-standard AI Resume Builder with LinkedIn screenshot vision extraction (`qwen2.5vl:7b` + Gemini/Groq).
+
+### 💬 ZeroMsg — WhatsApp Cloud API & Automation 🔗 [Live](https://wa.it4b.in)
+Multi-tenant WhatsApp Cloud API platform for OTP authentication, transactional alerts, and automated business messaging.
+
 ### 🏠 Pratappur Village Android App 🔗 [Download](https://drive.google.com/file/d/14w6r0j541FgUv-nUhGUpvOjfFlCVwGsI/view?usp=share_link)
 Personal initiative: Developed a comprehensive community app for my village. Features bilingual support (Hindi/English), emergency services, job listings, and photo gallery. Built with Flutter, Firebase Auth, and real-time sync. 7000+ downloads with active community engagement.
 
