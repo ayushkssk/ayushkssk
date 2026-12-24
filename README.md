@@ -19,37 +19,54 @@
 
 ## About
 
-I am the founder of **IT4B.in** (Innovation Technologies for Business Private Limited), based in **Arrah, Bihar**. I build production systems for hospitals, schools, shops, real estate, hotels and startups: websites that rank on Google, apps customers actually use, and automation that removes daily manual work.
+I am the founder of **IT4B.in** (Innovation Technologies for Business Private Limited), based in **Arrah, Bihar**, with work delivered across Patna, Hajipur and clients in India. **50+ projects** across websites, mobile apps, ERP/CRM, HMIS, school systems, e-commerce, WhatsApp automation, AI chatbots, Chrome extensions, desktop software and web-scraping workflows.
+
+I do not work for one department. I have built and handled systems for **hospitals, schools and coaching institutes, real estate, retail and e-commerce, travel, renewable energy, finance and CA firms, nutrition and paediatric care, FPO and tender work, IT services and community platforms**.
 
 Any stack the project needs. If I do not know it yet, I learn it and ship.
 
-| Focus | What it means |
+---
+
+## Achievements
+
+| Recognition | Detail |
 |---|---|
-| **Product** | BikeMed Assist, ARRAH ONE, IT4B Attendance, tender and billing systems |
-| **Client systems** | ERP, CRM, HMIS, school and hospital platforms, e-commerce |
-| **Automation** | WhatsApp Cloud API, AI chatbots, Chrome extensions, web scraping to WhatsApp / Excel / auto-post |
-| **Infrastructure** | Self-hosted IT4BBase (customized Appwrite) on Oracle Cloud, Docker, Linux |
+| **First Prize, Seva First Innovation Challenge 2026** | BikeMed Assist, doorstep care-coordination for elderly parents in Arrah |
+| **State-Level Pitching Round, Patna** | Selected to pitch BikeMed Assist at B-HUB, Fraser Road, Patna |
+| **Vision 2 Venture Grand Hackathon, IIT Patna** | Certificate received, met Ms Shreyasi Singh, Minister of IT, Bihar |
+| **IIT Patna Incubation Centre** | IT4B HealthSuite grant support for hospital software |
+| **Startup India / DPIIT recognized startup** | Innovation Technologies for Business Private Limited |
+| **50+ projects delivered** | Websites, apps, ERP/CRM/HMIS, automation and digital marketing |
 
 ---
 
-## Featured work
+## Work across departments
 
-### BikeMed Assist — Care That Reaches First
-Doorstep care-coordination for elderly parents in Arrah, mainly bought by out-of-station and NRI children. A police-verified bike responder reaches first in **6 to 12 minutes**, coordinates care and keeps the family updated. Patients are never carried on the bike.
+| Department | Work delivered |
+|---|---|
+| **Healthcare** | Hospital websites, HMIS, patient and appointment systems, WhatsApp alerts, BikeMed Assist care-coordination |
+| **Education** | School and coaching websites, student apps, attendance, exam and study tools, online classes support |
+| **Real estate** | Company websites, land and property platforms, lead CRM, daily social media and poster systems |
+| **Retail and e-commerce** | Online stores, catalogues, billing, WhatsApp ordering and customer automation |
+| **Business operations** | ERP, CRM, billing, proforma and invoice systems, attendance, reports and dashboards |
+| **Travel, renewable, finance** | Travel, solar/renewable, CA and finance client websites and business systems |
+| **Marketing** | Social media handling, ad campaign setup, Google SEO, Google Business Profile, posters and reels |
+| **Automation** | WhatsApp Cloud API, AI chatbots, Chrome extensions, desktop software, scraping to WhatsApp / Excel / auto-post |
+| **Community** | ARRAH ONE hyperlocal platform, village app, election campaign systems |
 
-**First Prize, Seva First Innovation Challenge 2026.**
+Selected client work includes hospitals, real-estate groups, education institutes, e-commerce brands, IT service companies and startups. Client names and amounts stay private unless the client publishes them.
 
-### IT4B HealthSuite (IT4BHIMS)
-Multi-tenant hospital management software built from scratch, with tenant isolation and hospital-wise operations.
+---
 
-### IT4B Attendance
-Multi-tenant attendance with eSSL biometric devices and WhatsApp alerts for parents and management. Live at [attendance.base.it4b.in](https://attendance.base.it4b.in).
+## Products I have built
 
-### ARRAH ONE
-Hyperlocal platform for Arrah: local services, businesses, city updates and BikeMed Assist integrated.
-
-### ZeroMsg + IT4BBase
-WhatsApp automation platform and a self-hosted backend/cloud platform with wildcard hosting and automated backups.
+- **BikeMed Assist** — Care That Reaches First. Police-verified responder in 6 to 12 minutes, family updates, patients never on the bike.
+- **IT4B HealthSuite (IT4BHIMS)** — Multi-tenant hospital software built from scratch.
+- **IT4B Attendance** — eSSL biometric attendance with WhatsApp alerts.
+- **ARRAH ONE** — Hyperlocal Arrah platform with local services and businesses.
+- **BillBook and CRM** — Billing, proforma, payment tracking and client management.
+- **ZeroMsg and IT4BBase** — WhatsApp automation and self-hosted backend/cloud on Oracle Cloud.
+- **Tender platform** — Tender discovery and business opportunity workflows.
 
 ---
 
